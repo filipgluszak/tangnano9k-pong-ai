@@ -1,0 +1,27 @@
+// 27 MHz crystal
+IO_LOC "clk" 52;
+IO_PORT "clk" PULL_MODE=UP;
+
+// Buttons (active low)
+IO_LOC "btn1" 3;
+IO_PORT "btn1" PULL_MODE=UP;
+IO_LOC "btn2" 4;
+IO_PORT "btn2" PULL_MODE=UP;
+
+// LEDs (active low)
+IO_LOC "led[0]" 10;
+IO_LOC "led[1]" 11;
+IO_LOC "led[2]" 13;
+IO_LOC "led[3]" 14;
+IO_LOC "led[4]" 15;
+IO_LOC "led[5]" 16;
+
+// HDMI connector: differential pairs (positive pin, negative pin)
+IO_LOC "tmds_clk_p" 69,68;
+IO_PORT "tmds_clk_p" PULL_MODE=NONE DRIVE=8 IO_TYPE=LVCMOS33D;
+IO_LOC "tmds_d0_p" 71,70;
+IO_PORT "tmds_d0_p" PULL_MODE=NONE DRIVE=8 IO_TYPE=LVCMOS33D;
+IO_LOC "tmds_d1_p" 73,72;
+IO_PORT "tmds_d1_p" PULL_MODE=NONE DRIVE=8 IO_TYPE=LVCMOS33D;
+IO_LOC "tmds_d2_p" 75,74;
+IO_PORT "tmds_d2_p" PULL_MODE=NONE DRIVE=8 IO_TYPE=LVCMOS33D;

@@ -1,0 +1,7 @@
+pong.json
+pnr.json
+pong.fs
+*.log
+*.ppm
+*.vvp
+.DS_Store
